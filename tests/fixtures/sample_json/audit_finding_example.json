@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "finding_id": "find_duty_001",
+  "source_agent": "Bullet Classification Agent",
+  "source_agent_id": "V3-A.4",
+  "run_id": "run_001",
+  "category": "bullet",
+  "severity": 4,
+  "tier": "Critical",
+  "evidence": "Responsible for managing the payments infrastructure.",
+  "explanation": "Bullet at role 0, bullet 0 uses duty-language (starts with 'Responsible for') rather than achievement-language.",
+  "recommendation": "Rewrite as achievement-language with a strong verb and a quantified outcome. Pattern: verb + object + scope + outcome.",
+  "resume_location": {
+    "section": "Experience",
+    "role_index": 0,
+    "bullet_index": 0,
+    "char_range": null
+  },
+  "confidence": 0.95,
+  "traceability": {
+    "agent_version": "v1.0.0",
+    "produced_at": "2026-06-20T14:30:25Z",
+    "call_id": "call_abc123"
+  },
+  "validation_status": "validated",
+  "conflicts_with": null
+}

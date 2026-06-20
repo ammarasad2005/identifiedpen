@@ -1,0 +1,12 @@
+John Smith
+john@email.com
+
+Work Experience
+Responsible for managing the database.
+Worked on improving the search service.
+Helped with the deployment process.
+
+Education
+MIT
+B.S. Computer Science
+2019

@@ -1,0 +1,36 @@
+Jane Doe
+San Francisco, CA | jane.doe@email.com | +1-555-0123 | linkedin.com/in/janedoe | github.com/janedoe
+
+Summary
+Backend engineer with 6 years of experience scaling Go services.
+
+Experience
+Senior Software Engineer | Stripe | San Francisco, CA | Mar 2022 - Present
+- Owned the payments infrastructure for a 12-engineer team, processing $2.4M/day in transaction volume.
+- Migrated the auth service from JWT to OAuth2, reducing token refresh failures by 80%.
+- Led the adoption of blue-green deployments, cutting release-related incidents by 70%.
+
+Software Engineer | Datadog | New York, NY | Jun 2018 - Feb 2022
+- Built the metrics-ingestion pipeline in Go, handling 8M events/sec across 3 regions.
+- Cut p99 ingestion latency from 480ms to 95ms by introducing a Redis-backed buffer.
+- Mentored 3 junior engineers through their first production deployments.
+
+Education
+UC Berkeley
+B.S. in Computer Science
+May 2018
+GPA: 3.7
+
+Skills
+Languages: Go, Python, TypeScript
+Infrastructure: Kubernetes, AWS, Terraform
+Data: PostgreSQL, Kafka, Redis
+
+Projects
+Distributed Rate Limiter
+- Built a distributed rate-limiter in Go + Redis handling 10K req/sec.
+- github.com/janedoe/ratelimiter
+
+Certifications
+AWS Certified Solutions Architect - Amazon Web Services - 2023
+ Certified Kubernetes Administrator (CKA) - Cloud Native Computing Foundation - 2022

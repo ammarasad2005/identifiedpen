@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "run_id": "run_001",
+  "candidate_id": "res_001",
+  "target_jd_id": "jd_001",
+  "resume_ref": "res_001",
+  "jd_keywords_ref": "jd_001",
+  "phase": "audit",
+  "invoked_at": "2026-06-20T14:30:22Z"
+}

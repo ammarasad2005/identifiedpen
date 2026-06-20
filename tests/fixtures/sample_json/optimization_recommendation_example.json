@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "recommendation_id": "rec_001",
+  "source_agent": "Bullet Rewriting Agent",
+  "run_id": "run_001",
+  "target": {
+    "section": "Experience",
+    "role_index": 0,
+    "bullet_index": 0,
+    "char_range": null
+  },
+  "lever": "rewording",
+  "change": {
+    "original_content": "Responsible for managing the payments infrastructure.",
+    "new_content": "Owned the payments infrastructure for a 12-engineer team, processing $2.4M/day in transaction volume with 99.97% uptime.",
+    "change_type": "rewritten"
+  },
+  "rationale": "Original bullet uses duty-language. Rewrite uses strong verb 'Owned' and adds scope (12-engineer team) and outcome ($2.4M/day, 99.97% uptime).",
+  "source_finding_id": "find_duty_001",
+  "verification_status": "approved",
+  "verifier_notes": null,
+  "verified_at": "2026-06-20T14:30:44Z",
+  "produced_at": "2026-06-20T14:30:42Z",
+  "traceability": {
+    "agent_version": "v1.0.0",
+    "produced_at": "2026-06-20T14:30:42Z",
+    "call_id": "call_def456"
+  }
+}
